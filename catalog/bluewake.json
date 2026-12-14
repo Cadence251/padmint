@@ -32,9 +32,9 @@
     "GZLE01"
   ],
   "free_space_gb": 25,
-  "player_help": "https://github.com/chrissotraidis/bluewake#install",
+  "player_help": "https://github.com/chrissotraidis/bluewake#get-bluewake",
   "off_mac": {
-    "url": "https://github.com/chrissotraidis/bluewake#install",
+    "url": "https://github.com/chrissotraidis/bluewake#get-bluewake",
     "tag": "Windows and Linux downloads",
     "text": "BlueWake has ready-to-play downloads for Windows and Linux in its latest release; PadMint isn't needed for those. On Windows, unzip it, open BlueWake.exe and choose your own disc. On Linux (x86-64), make the AppImage executable, open it and choose your own disc. Both need a CPU with AVX2. For iPhone and iPad, PadMint builds BlueWake on a Mac with Apple Silicon (M1 or newer) and Xcode, or experimentally on a Windows PC. GitHub Cloud Build can't make it, because the build turns code from your own disc into the app.",
     "translations": {
